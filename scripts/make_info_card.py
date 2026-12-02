@@ -59,11 +59,6 @@ ROWS = [
     ("kv", "Langs", "JavaScript, TypeScript, Python"),
     ("kv", "Database", "PostgreSQL, MySQL, MongoDB"),
     ("kv", "Tools", "VS Code, Postman, WSL, Git, GitHub"),
-    ("kv", "DevOps", "Docker, GitHub Actions"),
-    ("gap",),
-    ("sec", "Highlights"),
-    ("bul", "16 public repositories"),
-    ("bul", "Contributing to an LMS repo"),
 ]
 
 
